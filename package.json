@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "firebase": "^10.14.1",
+    "node": "^22.10.0"
+  }
+}
